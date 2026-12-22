@@ -19,7 +19,7 @@ function luna(card) {
         }
     });
     let sum = 0;
-    oddMassNumber.forEach(element => sum += Number(element));
+    oddMassNumberL.forEach(element => sum += Number(element));
     evenMassNumber.forEach(element => sum += Number(element));
     if ((sum % 10) === 0) {
         return true;
